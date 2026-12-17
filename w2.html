@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Frohe Weihnachten Maus</title>
+<style>
+:root{--bg1:#dcefff;--bg2:#a9cdf2;--fg:#0b2a4a;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg1:#10294d;--bg2:#050d1f;--fg:#fff}}
+:root[data-theme="dark"]{--bg1:#10294d;--bg2:#050d1f;--fg:#fff}
+html{scroll-padding-top:env(safe-area-inset-top,0px);height:100%}
+body{margin:0;min-height:100%;background:linear-gradient(var(--bg1),var(--bg2));color:var(--fg);font-family:Georgia,"Times New Roman",serif;overflow-x:hidden}
+[hidden]{display:none!important}
+.s{min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:24px;box-sizing:border-box;position:relative;z-index:1}
+h1{font-size:clamp(2.2rem,10vw,3.6rem);margin:0 0 8px}
+p{font-size:1.15rem;margin:0 0 28px}
+button{font:inherit;cursor:pointer}
+.go,.nx{background:#c62828;color:#fff;border:0;border-radius:999px;padding:14px 44px;font-size:1.3rem;box-shadow:0 4px 14px rgba(0,0,0,.35)}
+.skip{background:none;border:0;color:var(--fg);opacity:.7;margin-top:14px;text-decoration:underline;font-size:.95rem}
+.fl{position:fixed;top:-10px;border-radius:50%;background:#fff;opacity:.85;animation:fall linear infinite;pointer-events:none;z-index:0}
+@keyframes fall{to{transform:translateY(110vh) translateX(30px)}}
+svg{width:100%;max-width:420px;max-height:78vh}
+#bub{opacity:0;transition:opacity .6s}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:14px;width:100%;max-width:420px;margin:8px 0 24px}
+.card{perspective:800px;background:none;border:0;padding:0;aspect-ratio:3/2}
+.in{position:relative;width:100%;height:100%;transition:transform .6s;transform-style:preserve-3d}
+.card.f .in{transform:rotateY(180deg)}
+.fc{position:absolute;inset:0;border-radius:12px;display:flex;align-items:center;justify-content:center;padding:10px;box-sizing:border-box;backface-visibility:hidden;-webkit-backface-visibility:hidden;color:#0b2a4a;font-size:1rem;box-shadow:0 3px 10px rgba(0,0,0,.3);border:1px solid rgba(0,0,0,.15)}
+.fc.fr{font-size:1.4rem;font-weight:bold}
+.fc.bk{transform:rotateY(180deg)}
+h2{font-size:1.5rem;margin:0 0 6px}
+</style>
+</head>
+<body>
+<section class="s" id="s1">
+  <h1>Frohe Weihnachten Maus</h1>
+  <p>wünscht dir Jannick</p>
+  <button class="go" id="go">Start</button>
+</section>
+
+<section class="s" id="s2" hidden>
+<svg viewBox="0 0 400 600" role="img" aria-label="Weihnachtsschlitten wirft ein Geschenk ab">
+<defs>
+  <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#050d1f"/><stop offset="1" stop-color="#2a5a8c"/></linearGradient>
+  <g id="rd"><ellipse cx="0" cy="0" rx="14" ry="8" fill="#8d5524"/><circle cx="16" cy="-8" r="6" fill="#8d5524"/><path d="M16-13l-4-9m4 9l5-9M-8 6l-4 11M8 6l4 11" stroke="#5d3a1a" stroke-width="2.5" fill="none" stroke-linecap="round"/><circle cx="22" cy="-8" r="2.6" fill="#e53935"/></g>
+</defs>
+<rect width="400" height="600" rx="14" fill="url(#sky)"/>
+<g fill="#fff"><circle cx="40" cy="40" r="1.6"/><circle cx="120" cy="70" r="1.4"/><circle cx="300" cy="35" r="1.8"/><circle cx="360" cy="95" r="1.4"/><circle cx="220" cy="55" r="1.3"/><circle cx="70" cy="150" r="1.5"/><circle cx="340" cy="170" r="1.5"/></g>
+<circle cx="335" cy="55" r="20" fill="#fff8dc"/>
+<path d="M0 548q200-26 400 0v52H0z" fill="#f4f8ff"/>
+<g id="tree"><rect x="192" y="522" width="16" height="28" fill="#6d4c41"/><path d="M200 395l-48 80h96zM200 440l-60 80h120zM200 480l-70 50h140z" fill="#2e7d32"/><path d="M200 380l5 12h12l-10 8 4 12-11-7-11 7 4-12-10-8h12z" fill="#fdd835"/><circle cx="178" cy="500" r="5" fill="#e53935"/><circle cx="224" cy="490" r="5" fill="#fdd835"/><circle cx="196" cy="458" r="4" fill="#e53935"/></g>
+
+<g id="sl" style="transform:translate(-230px,110px)">
+  <path d="M-52 0h72l8-16h-10l-5 9h-65z" fill="#c62828"/>
+  <path d="M-58 9q45 9 92 0" stroke="#d4af37" stroke-width="3" fill="none" stroke-linecap="round"/>
+  <circle cx="-22" cy="-12" r="6" fill="#f5cba7"/><path d="M-28-14l6-11 7 11z" fill="#d32f2f"/>
+  <path d="M26-8L68-14M26-8L104-14" stroke="#fff" stroke-width="1.2"/>
+  <use href="#rd" x="72" y="-14"/><use href="#rd" x="110" y="-14"/>
+</g>
+
+<g id="sk" style="transform:translate(200px,125px);opacity:0">
+  <path d="M-22 0q-9 30 0 42h44q9-12 0-42z" fill="#8d6e63"/>
+  <ellipse id="mouth" cx="0" cy="0" rx="22" ry="6" fill="#3e2723" style="opacity:0;transition:opacity .4s"/>
+  <path id="tie" d="M-22 0q22-16 44 0l-8-8h-28z" fill="#a1887f" style="transition:opacity .4s"/>
+</g>
+
+<g id="gf" style="transform:translate(200px,520px) scale(0)">
+  <rect x="-20" y="-20" width="40" height="30" fill="#1565c0"/>
+  <rect x="-4" y="-20" width="8" height="30" fill="#fdd835"/>
+  <g id="lid"><rect x="-23" y="-30" width="46" height="11" fill="#0d47a1"/><rect x="-4" y="-30" width="8" height="11" fill="#fdd835"/><circle cx="-7" cy="-35" r="6" fill="#fdd835"/><circle cx="7" cy="-35" r="6" fill="#fdd835"/></g>
+</g>
+
+<g id="bub"><rect x="85" y="248" width="230" height="76" rx="14" fill="#fff"/><path d="M188 323h24l-10 48z" fill="#fff"/>
+<g font-family="Georgia,serif" font-size="15" fill="#0b2a4a" text-anchor="middle"><text x="200" y="273">Für jeden Tag im neuen</text><text x="200" y="293">Jahr gibt’s einen Zettel!</text><text x="200" y="313">Such dir eine Farbe aus.</text></g></g>
+</svg>
+<button class="nx" id="nx" hidden>Weiter</button>
+<button class="skip" id="sk2">Überspringen</button>
+</section>
+
+<section class="s" id="s3" hidden>
+  <h2>Welche Farbe passt zu deiner Stimmung?</h2>
+  <p>Tippe auf eine Farbe, um sie umzudrehen.</p>
+  <div class="grid" id="grid"></div>
+  <p>Frohe Weihnachten, Maus. Dein Jannick ❤️</p>
+</section>
+
+<script>
+const $=id=>document.getElementById(id);
+const show=n=>["s1","s2","s3"].forEach(i=>$(i).hidden=i!==n);
+for(let i=0;i<38;i++){const d=document.createElement("div"),s=3+Math.random()*5;d.className="fl";d.style.cssText=`left:${Math.random()*100}%;width:${s}px;height:${s}px;animation-duration:${6+Math.random()*8}s;animation-delay:-${Math.random()*10}s`;document.body.appendChild(d)}
+const mv=(id,x,y,ms,ease,sc)=>{const e=$(id);e.style.transition=`transform ${ms}ms ${ease}`;e.style.transform=`translate(${x}px,${y}px) scale(${sc==null?1:sc})`};
+let timers=[];const at=(ms,f)=>timers.push(setTimeout(f,ms));
+function play(){
+  at(60,()=>mv("sl",210,110,4000,"linear"));
+  at(4100,()=>{$("sk").style.opacity=1;mv("sk",200,512,1500,"ease-in");mv("sl",650,80,3500,"linear")});
+  at(5800,()=>{$("tie").style.opacity=0;$("mouth").style.opacity=1});
+  at(6200,()=>mv("gf",200,478,1100,"ease-out"));
+  at(7600,()=>{const l=$("lid");l.style.transition="transform .7s";l.style.transform="translate(12px,-26px) rotate(-25deg)"});
+  at(8300,()=>$("bub").style.opacity=1);
+  at(10500,()=>$("nx").hidden=false);
+}
+function cards(){
+  const lieb=true;
+  const c=[["Gelb","#fff59d","Gelb = für Sprüche, die den Tag versüßen"],["Rosa","#f8bbd0","Rosa = für schlechte Tage"],["Grün","#c8e6c9","Grün = für gute Tage"],["Blau","#bbdefb","Blau = zum Lächeln und Lachen"]];
+  if(lieb)c.push(["Weiß","#ffffff","Weiß = Gründe, warum ich dich liebe, und ein paar freche Überraschungen"]);
+  $("grid").innerHTML="";
+  c.forEach(([n,col,t])=>{const b=document.createElement("button");b.className="card";b.innerHTML=`<div class="in"><div class="fc fr" style="background:${col}">${n}</div><div class="fc bk" style="background:${col}">${t}</div></div>`;b.onclick=()=>b.classList.toggle("f");$("grid").appendChild(b)});
+}
+function end(){timers.forEach(clearTimeout);cards();show("s3");window.scrollTo(0,0)}
+$("go").onclick=()=>{show("s2");play()};
+$("nx").onclick=end;$("sk2").onclick=end;
+window.addEventListener("hashchange",()=>{if(!$("s3").hidden)cards()});
+</script>
+</body>
+</html>
